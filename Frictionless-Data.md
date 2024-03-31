@@ -13,7 +13,7 @@ Here are some users whose pages will be investigated more:
   - Combo of Catalyst and Kaggle: https://www.kaggle.com/eldobbins/01-pudl-data-access-dobbins-healy/edit
   - https://www.kaggle.com/code/catalystcooperative/02-state-hourly-electricity-demand/notebook?scriptVersionId=165047424
 
-## Example
+## Examples
 
 Here is an example of the table schema:
 
@@ -51,3 +51,68 @@ Here is an example of the table schema:
 }
 ```
 
+Bits of Catalyst's FERC schema (really long but has no license)
+
+```
+{
+  "profile": "tabular-data-package",
+  "name": "ferc1-extracted-xbrl",
+  "title": "Ferc1 data extracted from XBRL filings",
+  "resources": [
+    {
+      "path": "sqlite:////home/mambauser/pudl_work/output/ferc1_xbrl.sqlite",
+      "profile": "tabular-data-resource",
+      "name": "corporate_officer_certification_001_duration",
+      "dialect": {
+        "table": "corporate_officer_certification_001_duration"
+      },
+      "title": "001 - Schedule - Corporate Officer Certification - duration",
+      "description": "ferc:ScheduleIdentificationAbstract",
+      "format": "sqlite",
+      "mediatype": "application/vnd.sqlite3",
+      "schema": {
+        "fields": [
+          {
+            "name": "entity_id",
+            "title": "Entity Identifier",
+            "type": "string",
+            "format": "default",
+            "description": "Unique identifier of respondent"
+          },
+          {
+            "name": "filing_name",
+            "title": "Filing Name",
+            "type": "string",
+            "format": "default",
+            "description": "Name of filing"
+...
+        "primary_key": [
+          "entity_id",
+          "filing_name",
+          "publication_time",
+          "start_date",
+          "end_date"
+        ]
+      }
+    },
+    {
+      "path": "sqlite:////home/mambauser/pudl_work/output/ferc1_xbrl.sqlite",
+      "profile": "tabular-data-resource",
+      "name": "corporate_officer_certification_001_instant",
+      "dialect": {
+        "table": "corporate_officer_certification_001_instant"
+      },
+      "title": "001 - Schedule - Corporate Officer Certification - instant",
+      "description": "ferc:ScheduleIdentificationAbstract",
+      "format": "sqlite",
+      "mediatype": "application/vnd.sqlite3",
+      "schema": {
+        "fields": [
+          {
+            "name": "entity_id",
+            "title": "Entity Identifier",
+            "type": "string",
+            "format": "default",
+            "description": "Unique identifier of respondent"
+...
+```
