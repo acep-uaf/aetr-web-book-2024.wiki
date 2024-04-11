@@ -17,12 +17,12 @@ You can view the CSS styling using the Inspector function of a web browser. For 
 }
 ```
 
-Changes to the width applied in `style.css`, `_quarto.yml`, and in the header of the file have no affect. That CSS style seems to take precedence, but why?
+Changes to the width applied in `style.css`, `_quarto.yml`, and in the header of the file have no effect. That CSS style seems to take precedence, but why?
 
 ### Observable
 
 On the other hand, https://observablehq.com/plot/features/plots#layout-options says "On Observable, the width can be set to the [standard width](https://github.com/observablehq/stdlib/blob/main/README.md#width) to make responsive plots" which means that the figures resize as the window size changes (i.e. for mobile devices etc)
 
-Width can be changed in the `ojs` code blocks for `Plot.plot`, and that does allow the style changes made to CSS via the various methods listed above to take affect. Adding width code: `Math.max(width, 550)`. However, the legend stayed on the left which looked dumb. 
+Width can be changed in the `ojs` code blocks for `Plot.plot`, and that does allow the style changes made to CSS via the various methods listed above to have an effect. Adding width code: `Math.max(width, 550)`. However, the legend stayed on the left which looked dumb. 
 
-So maybe figures must be 100% to be responsive, but being 100% requires them to be left justified. We are at an impasse.
+So maybe figures must be 100% to be responsive, but being 100% requires them to have width=100% which results in them being left justified. We are at an impasse.
