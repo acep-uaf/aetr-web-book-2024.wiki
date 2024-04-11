@@ -21,8 +21,8 @@ Changes to the width applied in `style.css`, `_quarto.yml`, and in the header of
 
 ### Observable
 
-On the other hand, https://observablehq.com/plot/features/plots#layout-options says "On Observable, the width can be set to the [standard width](https://github.com/observablehq/stdlib/blob/main/README.md#width) to make responsive plots" which means that the figures resize as the window size changes (i.e. for mobile devices etc)
+On the other hand, https://observablehq.com/plot/features/plots#layout-options says "On Observable, the width can be set to the [standard width](https://github.com/observablehq/stdlib/blob/main/README.md#width) to make responsive plots" which means that the figures resize as the window size changes (i.e. for mobile devices etc). Dynamic figure responsiveness is very valuable.
 
-Width can be changed in the `ojs` code blocks for `Plot.plot`, and that does allow the style changes made to CSS via the various methods listed above to have an effect. Adding width code: `Math.max(width, 550)`. However, the legend stayed on the left which looked dumb. 
+Width can be changed in the `ojs` code blocks for `Plot.plot`, and that does allow the style changes made to CSS via the various methods listed above to have an effect. To maintain responsiveness, can use code `Math.max(width, 550)` (gotten from Observable forum). However, the legend stayed on the left when the figure and caption moved over which looked dumb. 
 
-So maybe figures must be 100% to be responsive, but being 100% requires them to have width=100% which results in them being left justified. We are at an impasse.
+So maybe figures must have width=100% to be responsive, but that results in them being left justified. We are at an impasse.
