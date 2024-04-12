@@ -25,4 +25,8 @@ On the other hand, https://observablehq.com/plot/features/plots#layout-options s
 
 Width can be changed in the `ojs` code blocks for `Plot.plot`, and that does allow the style changes made to CSS via the various methods listed above to have an effect. To maintain responsiveness, can use code `Math.max(width, 550)` (gotten from Observable forum). However, the legend stayed on the left when the figure and caption moved over which looked dumb. 
 
-So maybe figures must have width=100% to be responsive, but that results in them being left justified. We are at an impasse.
+So maybe figures must have width=100% to be responsive, but that results in them being left justified. ~~We are at an impasse.~~
+
+### Solution
+
+Fixed by adding the option `width: width` to every plot. That tells Observable JS to make the width of the chart equal to the width of the display block.
