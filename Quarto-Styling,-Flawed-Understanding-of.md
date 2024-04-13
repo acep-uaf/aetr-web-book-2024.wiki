@@ -27,7 +27,7 @@ The key is that Quarto is transforming Markdown files to HTML files to make the 
 
 **CSS**: [Cascading Style Sheets](https://www.w3schools.com/css/css_intro.asp) is a language that defines how HTML elements are to be displayed. These commands can be in the HTML file or in an external file that is referenced within the HTML of a webpage. CSS associates HTML tags (like `<h1>` for a header) with qualities like size, color, alignment, etc.:
 
-```
+```css
 body {
   background-color: lightblue;
 }
@@ -38,15 +38,25 @@ h1 {
 }
 ```
 
-**Sass**: [Syntactically Awesome Style Sheets](https://sass-lang.com/) is a stylesheet language that’s compiled to CSS saved in a file that can be used in a website. It two syntaxes. The **SCSS** syntax (.scss) is a superset of CSS; all valid CSS is also valid SCSS. The indented syntax (.sass) has a different format with indentation instead of curly braces to nest statements, and newlines instead of semicolons. Sass allows variables, arguments, loops, and nested definitions. Here is an example of SCSS:
+**Sass**: [Syntactically Awesome Style Sheets](https://sass-lang.com/) is a stylesheet language that’s compiled to CSS that is saved in a file that can be used in a website. It has two syntaxes: **SCSS** (.scss) is a superset of CSS such that all valid CSS is also valid SCSS; and the Sass syntax (.sass) uses indentation instead of curly braces to nest statements and newlines instead of semicolons. Sass allows variables, arguments, loops, and nested definitions. Here is an example of SCSS:
 
-```
+```scss
 $primary-color: #3bbfce;
 
 .content-navigation {
   border-color: $primary-color;
   color: darken($primary-color, 10%);
 }
+```
+
+and Sass:
+
+```sass
+$primary-color: #3bbfce
+
+.content-navigation 
+  border-color: $primary-color
+  color: darken($primary-color, 10%)
 ```
 
 **Bootstrap**: A development framework that can create responsive websites using, essentially, a whole bunch of special CSS cases. [Bootstrap](https://getbootstrap.com) is built with Sass; Bootstrap has [default values](https://github.com/twbs/bootstrap/blob/main/scss/_variables.scss) for a set of SCSS variables which results in standard looks like the big black buttons. HTML documents rendered with [Quarto use Bootstrap 5](https://quarto.org/docs/output-formats/html-themes.html) by default, so would have this default look.
