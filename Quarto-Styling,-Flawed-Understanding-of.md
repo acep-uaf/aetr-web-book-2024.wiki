@@ -23,6 +23,8 @@ Quarto describes multiple places where configurations can be defined, and then w
 
 The key is that Quarto is transforming Markdown files to HTML files to make the website. Quarto aims to provide infinite options for styling, and to have these apply on a mobile device as nicely as in a big browser window. To accomplish this, it uses a variety of technologies.
 
+### Definitions
+
 **CSS**: [Cascading Style Sheets](https://www.w3schools.com/css/css_intro.asp) is a language that defines how HTML elements are to be displayed. These commands can be in the HTML file or in an external file that is referenced within the HTML of a webpage. CSS associates HTML tags (like `<h1>` for a header) with qualities like size, color, alignment, etc.:
 
 ```
@@ -51,6 +53,8 @@ $primary-color: #3bbfce;
 
 **Bootswatch**: [Bootswatch](https://bootswatch.com) is a set of free themes for Bootstrap. Quarto includes 25 of these so you don't have to start with the default Bootstrap look.
 
+### Putting it Together
+
 So what seems to be happening with the overlapping methods of Quarto styling is:
 - Before rendering, Quarto merges document, directory, and project (global) options. Document level options take priority, followed by directory options and finally project-level options.
 - If that merged result defines a `format`, then those rules are applied during the render.
@@ -59,7 +63,7 @@ So what seems to be happening with the overlapping methods of Quarto styling is:
   - Quarto has a [set of SCSS variables](https://quarto.org/docs/output-formats/html-themes.html#sass-variables) that it prioritizes, but it is unclear why those or what the result of that is.
 - If you want to adjust the clobbering, add a `.scss` file to the list of theme elements and put your new options in there. That seems to be the last rules applied so should have ultimate control.
 
-## How to Check
+## How to Learn More
 
 Use the Inspect option on a browser and navigate to the element in the webpage that concerns you. The CSS options and their origins will appear in the sidebar. Crossed out options have been clobbered by rule that was applied "later". You can interactively deactivate rules with the checkboxes or change values by highlighting them.
 
