@@ -14,7 +14,7 @@ Quarto describes multiple places where configurations can be defined, and then w
   - A [predefined theme](https://quarto.org/docs/output-formats/html-themes.html) in SCSS
   - [More About Quarto Themes](https://quarto.org/docs/output-formats/html-themes-more.html) including references to Bootstrap and SCSS
   - Additional [SCSS Styles](https://quarto.org/docs/output-formats/html-themes.html#custom-themes) as additional file(s) listed along with the theme
-- `ojs` includes options for styling figures that are documented at **`<insert URL>`**
+- `ojs` includes options for styling figures that are documented at [Observable Plot](https://observablehq.com/plot/features/plots#layout-options) (sorta). Or maybe [Observable JS](https://observablehq.com/@observablehq/observables-not-javascript) (in the context of Notebooks).
 
 
 "In addition to the above Sass variables, Bootstrap itself supports hundreds of additional variables. You can [learn more about Bootstrap’s use of Sass variables](https://getbootstrap.com/docs/5.1/customize/sass/) or review the [raw variables and their default values](https://github.com/twbs/bootstrap/blob/main/scss/_variables.scss)." from the very bottom of [HTML Theming](https://quarto.org/docs/output-formats/html-themes.html#custom-themes).  That's right. "Theming" as a verb.
