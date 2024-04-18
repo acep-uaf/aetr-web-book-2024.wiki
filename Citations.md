@@ -42,7 +42,7 @@ Citing a website in BibLaTex is much better. It looks like:
 
 ### Citable Articles
 
-In addition to generated bibliographies, Quarto can also add a citation element to a webpage - a process they call [Citable Articles](https://quarto.org/docs/authoring/create-citeable-articles.html#web-articles).  The element is in a separate section coded `<div id="quarto-appendix" id="quarto citation">`, which the Quarto documentation calls an "appendix". Note: this is not the same as a web book Appendix section. In fact, this method of creating a citation does not seem to work in a web book.
+In addition to generated bibliographies, Quarto can also add a citation element (in text and BibLaTeX) to a webpage - a process they call [Citable Articles](https://quarto.org/docs/authoring/create-citeable-articles.html#web-articles).  The element is in a separate section coded `<div id="quarto-appendix" id="quarto citation">`, which the Quarto documentation calls an "appendix". Note: this is not the same as a web book Appendix section. In fact, this method of creating a citation does not seem to work in a web book.
 
 The formatting for Citable Articles must be placed in the front matter header of the page where the citation will occur. If you put it in `_quarto.yml`, adds a citation to every page and uses the title of the page, not the title of the website.
 
@@ -55,4 +55,24 @@ author:
 citation: true
 ```
 
-Formats the author as `Center for Energy and Power, Alaska`. Perhaps that can be altered with CSL.  
+Formats the author as `Center for Energy and Power, Alaska`. Perhaps that can be altered with CSL. 
+
+### RIS file format
+
+[RIS](https://en.wikipedia.org/wiki/RIS_(file_format)) is a citation format developed by Research Information Systems, Incorporated. It is supported by reference manager software, but Quarto does not seem to care about it at all. It uses `WEB` as the type (`TY`) of reference for web pages. An example would be 
+
+```
+TY  - WEB
+AU  - Alaska Center for Energy and Power
+TI  - 2024 Alaska Electricity Trends Report
+PY  - 2024
+DA  - 2024-04-16
+UR  - https://acep-uaf.github.io/aetr-web-book-2024/
+N1  - Accessed on April 16, 2024
+ER  -
+```
+
+where TY = Type, AU = Author, TI = title, PY = publication year, DA = date accessed, UR = URL, N1 = Notes, and ER = End Record.
+
+
+
