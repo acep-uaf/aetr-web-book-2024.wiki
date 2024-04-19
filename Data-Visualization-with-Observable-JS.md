@@ -30,3 +30,16 @@ So maybe figures must have width=100% to be responsive, but that results in them
 ### Solution
 
 Fixed by adding the option `width: width` to every plot. That tells Observable JS to make the width of the chart equal to the width of the display block.
+
+## Centering legends for Figures
+
+Charts (plots) built with Observable JS have default styling applied to them. Not all styling/placement elements can be modified with options in the `Plot.plot({})` call. In particular, we found that wrapping the plots in a Quarto figure element was ideal for centering the charts along with the above [full-width](#figure-width-and-alignment) plot option.
+
+We noticed through element inspection of the built web book that along the render chain, Observable applies the following CSS class to the legend area of a plot `.plot-d6a7b5-swatches-wrap`. By default the wrapping behavior justifies to the left.
+
+We center the legends on every chart by adding custom CSS styling to change the wrapping behavior of the legend element,
+```
+.plot-d6a7b5-swatches-wrap {
+    justify-content: center;
+}
+```
