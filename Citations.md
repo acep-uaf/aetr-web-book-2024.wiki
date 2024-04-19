@@ -59,10 +59,10 @@ Formats the author as `Center for Energy and Power, Alaska`. Perhaps that can be
 
 ### RIS file format
 
-[RIS](https://en.wikipedia.org/wiki/RIS_(file_format)) is a citation format developed by Research Information Systems, Incorporated. It is supported by reference manager software, but Quarto does not seem to care about it at all. It uses `WEB` as the type (`TY`) of reference for web pages. An example would be 
+[RIS](https://en.wikipedia.org/wiki/RIS_(file_format)) is a citation format developed by Research Information Systems, Incorporated. It is supported by reference manager software, but Quarto does not seem to care about it at all. EndNote uses `WEB` as the type (`TY`) of reference for web pages, but Zotero uses `ELEC`. An example would be:
 
 ```
-TY  - WEB
+TY  - ELEC
 AU  - Alaska Center for Energy and Power
 TI  - 2024 Alaska Electricity Trends Report
 PY  - 2024
