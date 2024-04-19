@@ -1,7 +1,20 @@
-## What we wanted
+## Original Goal
 
 Dayne asked for a "How to Cite" statement on the Credits page. This got expanded to download buttons that can export various bibliographic formats.
 
+#### Chicago Manual of Style
+
+We decided to base the citation on CMS. [Examples](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html#cg-website)
+
+```
+Bouman, Katie. “How to Take a Picture of a Black Hole.” Filmed November 2016 at 
+    TEDxBeaconStreet, Brookline, MA. Video, 12:51. 
+    https://www.ted.com/talks/katie_bouman_what_does_a_black_hole_look_like.
+Google. “Privacy Policy.” Privacy & Terms. Last modified April 17, 2017. 
+    https://www.google.com/policies/privacy/.
+Yale University. “About Yale: Yale Facts.” Accessed May 1, 2017. 
+    https://www.yale.edu/about-yale/yale-facts.
+```
 ## Background
 
 Quarto can incorporate citations using PanDoc in various formats ([Citations and Footnotes](https://quarto.org/docs/authoring/footnotes-and-citations.html)).  They document the formats thusly
