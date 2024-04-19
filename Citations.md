@@ -87,5 +87,9 @@ ER  -
 
 where TY = Type, AU = Author, TI = title, PY = publication year, DA = date accessed, UR = URL, N1 = Notes, and ER = End Record.
 
+## Final Solution
 
+Ian used `ojs` to make download buttons with format hardcoded based on the examples above, but the date dynamically generated.
+
+Liz used Zotero to load the resulting files to make sure it works.  Overleaf also can read BibLaTeX files and gives great error messages; Overleaf helped diagnose problems involving the date format.
 
