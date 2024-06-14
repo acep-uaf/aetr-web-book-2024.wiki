@@ -55,9 +55,11 @@ To summarize, Quarto uses [KOMA Script](https://www.ctan.org/pkg/koma-script) do
 - [scrlttr2](https://www.ctan.org/pkg/scrlttr2): Letter ... whatever
 - slides?
 
-### LaTex overrides
+### LaTeX overrides
 
-To be filled in
+The guiding light for LaTex overrides is https://cameronpatrick.com/post/2023/07/quarto-thesis-formatting/
+
+To be filled in ...
 
 ## Irritants
 
