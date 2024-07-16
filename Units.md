@@ -25,6 +25,12 @@ Things to look at:
   - that R ref says "... links seem to be dead. UCUM is the preferred encoding for standards from the Open Geospatial Consortium"
 - https://cf-xarray.readthedocs.io/en/latest/units.html extends pint to be like UDUNITS1
 - https://github.com/frictionlessdata/specs/issues/216 and also https://github.com/frictionlessdata/specs/issues/537
+- https://www.qudt.org/doc/DOC_VOCAB-UNITS.html
+  - QUDT is a non-profit charity that is derived from the NASA Exploration Initiatives Ontology Models (NExIOM) project.
+  - it is under [active development](https://github.com/qudt/qudt-public-repo/releases)
+  - java libraries. https://github.com/eigendude/pyqudt is 4 years old. But it is RDF and JSON so we might be able to work something out.
+- https://github.com/annotated-types/annotated-types?tab=readme-ov-file#unit that would annotate a value
+  - "Please note that annotated_types itself makes no attempt to parse or validate the unit string in any way. That is left entirely to downstream libraries, such as [pint](https://pint.readthedocs.io/) or [astropy.units](https://docs.astropy.org/en/stable/units/)."
 
 ## Final Solution
 
