@@ -25,10 +25,36 @@ profile:
     - [pdf, html]
 ```
 
-### New project .yml files
+### New profile .yml files
 Then, we make the individual profile files. The naming structure is like this:  
 For a profile "pdf", make a YAML file called `_quarto-pdf.yml`. For the profile "html" make a YAML file called `_quarto-html.yml`.  
 Quarto will find these files during render and build accordingly. 
 
 ### Tailor project files
-Now that Quarto is pointed towards the profiles, we need to 
+Now that Quarto is pointed towards the profiles, we need to tailor each .yml file to our given format. For instance, `_quarto-pdf.yml` should only have settings applicable to PDF renderings, likewise for the HTML profile. 
+
+### Adjust GitHub Action
+At this point, Quarto is set to render the different profile settings, but the GitHub Actions Workflow has no idea what's going on. Modify the steps of the job in order to use the correct profile. For example, the file `.github/workflows/quarto-publish.yml` should include code like this. Notice the `QUARTO_PROFILE:` field
+```
+      - name: Publish to GitHub Pages (and render)
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          QUARTO_PROFILE: html
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} 
+
+      - name: Render PDF
+        uses: quarto-dev/quarto-actions/render@v2
+        with:
+          to: pdf
+          path: .
+        env:
+          QUARTO_PROFILE: pdf
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+With this, Quarto should run different profiles when rendering via GitHub Actions build/deploy. There are some nuances, make sure to read up first. It's easy to make a mess, trust me.
+
+## References
+https://quarto.org/docs/projects/profiles.html
