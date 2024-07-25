@@ -17,3 +17,7 @@ There are ways to accomplish this manually in your local repo, but the process i
 5. Edit Commit Message : GitHub will automatically create a commit message for the squashed commit, including the titles of all squashed commits. Delete this and write a single commit message that explains the PR.
 
 6. Click the "Squash and merge" button to confirm. GitHub will squash all the commits from the PR into a single commit and merge it into your main repository. 
+
+## Warning
+
+If you have lingering HTML files in your main branch from local renders, the GitHub action step will queue and never run. Dunno why.  Just make sure to remove all those rendered files, or make sure they are in a directory that is listed in `.gitignore` so they are not uploaded to GitHub.
