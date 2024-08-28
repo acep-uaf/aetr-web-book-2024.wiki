@@ -4,7 +4,7 @@ Quarto is great, on that we all agree. It can render books and websites and blog
 #### Yes but...
 With this functionality comes added complexity. Suddenly, a single `_quarto.yml` file will not suffice: the data portal *definitely* should not be included in the PDF. And the PDF formatting is messing up the website. And don't even get me started on the dashboard...
 
-#### Profiles
+#### [Profiles](https://quarto.org/docs/projects/profiles.html)
 You need profiles. These are separate YAML files that correspond to separate build settings. Do you want to build a website **and** a full-length PDF **and** an executive summary PDF? Make three different profiles! 
 
 ## Nuts and Bolts
@@ -32,6 +32,12 @@ Quarto will find these files during render and build accordingly.
 
 ### Tailor project files
 Now that Quarto is pointed towards the profiles, we need to tailor each .yml file to our given format. For instance, `_quarto-pdf.yml` should only have settings applicable to PDF renderings, likewise for the HTML profile. 
+
+### Rendering Locally
+
+[Web book Previewing](https://quarto.org/docs/websites/#website-preview) describes viewing the website locally by using `quarto preview` on the command line to generate HTML from the `qmd` files. The generated HTML code goes in the `_book/` directory. It should also automatically open a browser window. See `quarto preview help` for hints.
+
+If the default profile is not set in `_quarto.yml`, the `quarto preview` renders both, one after the other; however the second render clobbers the first so you can only view HTML or PDF depending on the order of the profile group. So in our case, it is better to specify which format you want to render with `quarto preview --profile html` or `quarto preview --profile pdf`, or to toggle `default` between the two by editing `_quarto.yml`.
 
 ### Adjust GitHub Action
 At this point, Quarto is set to render the different profile settings, but the GitHub Actions Workflow has no idea what's going on. Modify the steps of the job in order to use the correct profile. For example, the file `.github/workflows/quarto-publish.yml` should include code like this. Notice the `QUARTO_PROFILE:` field
